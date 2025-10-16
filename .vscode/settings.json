@@ -1,0 +1,11 @@
+{
+   "files.autoSave": "off",
+   "chat.sendElementsToChat.enabled": false,
+   "java.project.sourcePaths": [
+      "lib",
+      "JDBC"
+   ],
+   "java.project.referencedLibraries": [
+      "/home/workspace/my-project/lib/mysql-connector-j-9.4.0.jar"
+   ]
+}
